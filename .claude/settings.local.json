@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys,json; nb=json.load\\(sys.stdin\\); [print\\('[', c.get\\('cell_type'\\),']\\\\n', ''.join\\(c.get\\('source',[]\\)\\), '\\\\n---'\\) for c in nb['cells'][:10]]\")"
+    ]
+  }
+}
